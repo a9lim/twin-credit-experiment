@@ -4,8 +4,8 @@
     python scripts/train.py --arm A1p --base-model Qwen/Qwen3.5-9B --seed 0 \\
         --chat-template-kwarg enable_thinking=true
 
-Needs ``TINKER_API_KEY`` or ``tinker auth login`` for a real run. Telemetry goes to stdout in the workspace's
-``event | k=v`` grammar; pipe it to ``logs/<arm>-s<seed>.log``. Model ids must match
+Needs ``TINKER_API_KEY`` or ``tinker auth login`` for a real run. Telemetry goes to stdout in the
+``event | k=v`` grammar (``twin_credit_experiment.telemetry``); pipe it to ``logs/<arm>-s<seed>.log``. Model ids must match
 Tinker's catalog (``ServiceClient().get_server_capabilities()``).
 """
 

@@ -124,5 +124,5 @@ python scripts/fetch_post_prompts.py
 python scripts/fetch_dtbench.py
 python scripts/run_evals.py --base-url URL --model NAME --tag TAG --dry-run
 python scripts/train.py --arm A1p --base-model Qwen/Qwen3.5-9B --dry-run
-python -m transformer_experiments.references   # refetch paper copies
+python -m twin_credit_experiment.references   # refetch paper copies
 ```

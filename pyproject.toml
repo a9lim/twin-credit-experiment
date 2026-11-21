@@ -8,9 +8,10 @@ license = "CC-BY-SA-4.0"
 license-files = ["LICENSE"]
 authors = [{ name = "a9lim", email = "mx@a9l.im" }]
 dependencies = [
-    "transformer-experiments>=0.1",
+    "defusedxml",
     "json5",
     "numpy",
+    "pyyaml",
     "requests",
 ]
 

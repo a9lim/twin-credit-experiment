@@ -119,7 +119,7 @@ The design for training arms, controls and evaluations is in
 records the claim boundary.
 
 This is a research repo, not a library. The installable package exists so the
-experiment has an isolated namespace in the shared workspace Python.
+experiment has an isolated namespace in a9's shared Python environment.
 
 ## Install
 

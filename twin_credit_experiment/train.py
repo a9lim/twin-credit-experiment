@@ -21,7 +21,6 @@ from pathlib import Path
 from typing import Any, Literal, Protocol
 
 import numpy as np
-from transformer_experiments.telemetry import log, step_address
 
 from .chat import normalize_completion, opens_thinking, render_prompt
 from .control import control_reward, make_prompt
@@ -31,6 +30,7 @@ from .pricing import SpendMeter
 from .games import Game, Scheme
 from .post_env import load_post_prompts
 from .prompts import Framing, prompt_set
+from .telemetry import log, step_address
 
 
 @dataclass(frozen=True)

@@ -1,6 +1,6 @@
 # Load-bearing papers for this experiment. Markdown copies live beside this
 # file, gitignored — (re)fetch them with:
-#   python -m transformer_experiments.references
+#   python -m twin_credit_experiment.references
 references:
   - url: https://www.lesswrong.com/posts/hfNBEKaStASAYMLiu
     slug: oakhu2026-kimi-likes-cdt
